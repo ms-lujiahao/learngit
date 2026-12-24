@@ -4,3 +4,4 @@ Git has a mutable index called stage.
 Creating a new branch is quick and simple.
 Git tracks changes.
 分支管理策略
+This is dev branch.
